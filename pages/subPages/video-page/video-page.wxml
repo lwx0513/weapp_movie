@@ -1,0 +1,12 @@
+<video src="{{videourl}}" controls autoplay></video>
+<view style="padding: 20rpx;line-height: 50rpx;border-bottom: 1rpx solid rgb(230, 230, 230);">
+	<view style="font-size: 34rpx; font-weight: bold;">{{video.nm}}</view>
+	<view style="font-size: 26rpx; color: #999999;">{{video.showNum}}万播放</view>
+	<view>{{video.videoName}}</view>
+	<view style="font-size: 24rpx; color: black;">
+		<view>{{video.boxInfo}}</view>
+		<view>主演：{{video.desc}}</view>
+		<view>导演：{{video.dir}}</view>
+		<view>上映时间：{{video.pubDesc}}</view>
+	</view>
+</view>
